@@ -1,0 +1,6 @@
+{
+  "name": "Puma Cloud — PaaS Control Panel",
+  "description": "Self-hosted Docker PaaS control panel, one-click databases, real-time logs, and FrankenPHP/Traefik configuration generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
