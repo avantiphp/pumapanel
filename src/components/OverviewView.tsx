@@ -43,7 +43,7 @@ export function OverviewView({
   const runningDbs = databases.filter((d) => d.status === 'running').length;
   const sslRoutes = services.filter((s) => s.sslEnabled).length;
   const curlCmd =
-    'curl -o- https://raw.githubusercontent.com/avantiphp/pumapanel/v1.0.0/install.sh | bash';
+    'curl -fsSL https://raw.githubusercontent.com/avantiphp/pumapanel/v1.0.0/install.sh | bash';
 
   const handleCopyCurl = async () => {
     try {

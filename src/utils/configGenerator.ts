@@ -367,10 +367,10 @@ export function generateCurlInstallCommand(
   const baseUrl =
     'https://raw.githubusercontent.com/avantiphp/pumapanel/v1.0.0/install.sh';
   if (mode === 'standard') {
-    return `curl -o- ${baseUrl} | bash`;
+    return `curl -fsSL ${baseUrl} | bash`;
   }
   const { generator } = state;
-  return `curl -o- ${baseUrl} | PUMA_DB=${generator.panelDb} PUMA_DOMAIN=${generator.baseDomain} PUMA_EMAIL=${generator.acmeEmail} PUMA_SWARM=${generator.swarmEnabled} PUMA_WORKERS=${generator.frankenPhpWorkers} bash`;
+  return `curl -fsSL ${baseUrl} | PUMA_DB=${generator.panelDb} PUMA_DOMAIN=${generator.baseDomain} PUMA_EMAIL=${generator.acmeEmail} PUMA_SWARM=${generator.swarmEnabled} PUMA_WORKERS=${generator.frankenPhpWorkers} bash`;
 }
 
 export function generateInstallScript(state: WorkspaceState): string {
